@@ -1,16 +1,15 @@
-<div align="center">
-  <a href="https://github.com/mackmee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8¢er=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abrorbek+Sattarov+%F0%9F%91%8B;Convergence+Software+M.S.+Student+%40+CBNU;AI+%26+Interactive+3D+Web+Developer;Building+Intelligent+Software+Systems" alt="Typing SVG" />
-  </a>
-</div>
+<h1 align="center">Hi, I'm Abrorbek Sattarov 👋</h1>
+<p align="center">
+  <b>Convergence Software M.S. Student @ CBNU · AI & Interactive 3D Web Developer</b>
+</p>
 
 <p align="center">
+  <a href="https://linkedin.com/in/abror-sattarov-62a90843b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://instagram.com/abror_03.c"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" /></a>
   <a href="https://t.me/a1_1001"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
   <a href="mailto:abrorabrorsattarov@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=mackmee&style=for-the-badge&color=0e75b6" alt="Profile Views" />
 </p>
-
 ---
 
 ### 💫 About Me
