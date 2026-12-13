@@ -17,7 +17,7 @@ I am a Graduate Student in **Convergence Software** at **Chungbuk National Unive
 
 - 🔭 **Focus Areas:** Software Engineering, Artificial Intelligence, Full-Stack Development, and Interactive 3D Web Technologies.
 - 🛠️ **What I Build:** Practical software solutions combining modern web tech (**React, TypeScript, Three.js**) with **AI** capabilities.
-- 🚀 **Current Projects:** AI-powered 3D home design & cost-estimation tools, and interactive AI learning platforms.
+- 🚀 **Current Projects:** **ArchStudio 3D** (AI floorplan & cost estimator), **AI Language Village** (interactive 3D language-learning world), and **NIQOB**.
 - 🎯 **Goal:** Becoming a strong Software Engineer specializing in AI-driven applications and intelligent systems.
 
 ---
@@ -27,8 +27,8 @@ I am a Graduate Student in **Convergence Software** at **Chungbuk National Unive
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**🏗️ ArchStudio 3D**](https://github.com/mackmee/archstudio-3d) | AI-powered 2D-to-3D home floorplan visualizer, interactive interior designer, and smart construction cost estimator. | `React` `TypeScript` `Three.js` `AI` |
+| [**🌍 AI Language Village**](https://github.com/mackmee/ai-language-village) | Interactive 3D virtual town environment (café, shops & streets) for immersive AI-driven conversational language learning. | `Three.js` `React` `TypeScript` `AI` |
 | [**🛡️ NIQOB**](https://github.com/mackmee/niqob) | Child Digital Safety and AI Learning Platform designed to create a safer, smarter digital environment. | `Kotlin` `Android` `AI` |
-
 ---
 
 ### 💻 Tech Stack
